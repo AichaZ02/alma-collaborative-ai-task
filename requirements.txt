@@ -1,0 +1,8 @@
+streamlit
+pandas
+PyPDF2
+langchain-huggingface
+langchain-core
+python-dotenv
+huggingface-hub
+openpyxl
