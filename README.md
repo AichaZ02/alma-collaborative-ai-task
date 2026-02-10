@@ -2,7 +2,7 @@
 
 This repository contains a research prototype developed for the **ALMA PhD Trial Task**. The application explores how an LLM-driven "Senior Peer" can facilitate high-quality collaborative interactions in Computer Science education, moving away from simple "Answering machine" code generation toward shared problem-solving and pedagogical scaffolding.
 
-
+---
 
 ## **System Architecture**
 
@@ -65,4 +65,5 @@ The effectiveness of this prototype is evaluated based on its ability to prevent
 
 ---
 **Author:** Aicha Zouhair
+
 
