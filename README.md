@@ -5,7 +5,6 @@ This repository contains a research prototype developed for the **ALMA PhD Trial
 
 
 ## **System Architecture**
----
 
 The system is built on an **Adaptive Scaffolding Framework** that prioritizes student reasoning over technical delivery.
 
@@ -25,7 +24,6 @@ The system is built on an **Adaptive Scaffolding Framework** that prioritizes st
 
 
 ## **Setup & Execution**
----
 
 ### **1. Prerequisites**
 
@@ -58,7 +56,6 @@ streamlit run app.py
 
 
 ## **Evaluation & Methodology**
----
 
 The effectiveness of this prototype is evaluated based on its ability to prevent "Accept/Reject" behavior patterns. It achieves this through:
 
@@ -68,3 +65,4 @@ The effectiveness of this prototype is evaluated based on its ability to prevent
 
 ---
 **Author:** Aicha Zouhair
+
